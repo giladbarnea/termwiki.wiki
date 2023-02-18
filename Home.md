@@ -1,3 +1,3 @@
 Welcome to the termwiki wiki!
 
-[[Page Specification|Page-Specification.md]]
+[Page Specification](https://github.com/giladbarnea/termwiki/wiki/Page-Specification)
